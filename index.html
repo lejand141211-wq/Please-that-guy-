@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>재낭머니 시스템</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+
+<div class="container">
+
+  <div class="left">
+    <h2>회원가입</h2>
+    <input id="su_name" placeholder="닉네임"><br>
+    <input id="su_pw" placeholder="비밀번호" type="password"><br>
+    <button onclick="signup()">회원가입</button>
+    <p id="su_msg"></p>
+  </div>
+
+  <div class="right">
+    <h2>로그인</h2>
+    <input id="li_name" placeholder="닉네임"><br>
+    <input id="li_pw" placeholder="비밀번호" type="password"><br>
+    <button onclick="login()">로그인</button>
+    <p id="li_msg"></p>
+
+    <div id="earnBox" style="display:none;">
+      <h3>돈 버는 기능</h3>
+      <button onclick="earn()">💰 재낭 +1 얻기</button>
+      <p id="money"></p>
+    </div>
+
+    <div id="adminPanel" style="display:none;">
+      <h3>관리자 패널</h3>
+      <input id="target" placeholder="유저 닉네임">
+      <input id="amount" type="number" placeholder="금액">
+      <button onclick="adminGive()">지급하기</button>
+      <p id="adminMsg"></p>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body></html>

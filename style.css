@@ -1,0 +1,5 @@
+
+body{font-family:sans-serif;padding:20px;}
+.container{display:flex;gap:40px;}
+.left,.right{width:45%;border:1px solid #ccc;padding:20px;border-radius:10px;}
+button{margin-top:10px;padding:8px 14px;}
